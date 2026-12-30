@@ -1,0 +1,14 @@
+wp-config.php
+.[STRIPPED 80 bytes]*/
+*.log
+wp-admin/
+wp-includes/
+/*.php
+!wp-content/
+wp-content/*
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/yourtheme
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/yourplugin
