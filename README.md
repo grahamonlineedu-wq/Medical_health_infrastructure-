@@ -1,4 +1,4 @@
-# Medical_health_infrastructure-
+# Medical_health_infrastructure
 # Dr. Williams Bappeigan, MD - Emergency Health Restock
 
 > **Physician-curated health essentials at 70% off.** Limited inventory restock for Abuja residents. NAFDAC-compliant sources.
